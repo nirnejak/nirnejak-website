@@ -5,6 +5,7 @@ export interface Project {
 
 export const ALL_SITES: { products: Project[]; websites: Project[] } = {
   products: [
+    { title: "Contra", link: "https://contra.com/" },
     { title: "Acquisity", link: "https://www.acquisity.ai/" },
     { title: "Superserve - Platform", link: "https://console.superserve.ai/" },
     { title: "Data Vidhya", link: "https://datavidhya.com/" },
